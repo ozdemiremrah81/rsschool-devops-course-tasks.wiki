@@ -1,0 +1,1 @@
+The code may have include some secrets like AWS keys but, do not worry about them as they are already revoked.
